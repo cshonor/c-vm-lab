@@ -29,7 +29,7 @@
 | 内存模型 | 扁平 `uint8_t[]` / 分段 / 带 MMIO 映射 | 能否接上嵌入式寄存器访问那套心智 |
 | 终极目标 | 只做解释器 / 加断点单步调试器 / 接 JIT | 决定项目规模 |
 | 构建 | clang + ld.lld（沿用本机 `cdev` 工具链）/ make / cmake | Makefile 与 CI 形态 |
-| 远端 | 本地自留 / 推到 GitHub `cshonor` 下（public / private） | 见文末 |
+| 远端 | ✅ 已推到 GitHub `cshonor/c-vm-lab`（SSH 认证可用，空仓库起步，`main` 已同步） | 已就绪 |
 
 ---
 
@@ -88,6 +88,6 @@ c-vm-lab/
 ## 当前进度
 
 - [x] 立项、命名、目录规范
+- [x] 建 GitHub 远端：[cshonor/c-vm-lab](https://github.com/cshonor/c-vm-lab) · `git@github.com:cshonor/c-vm-lab.git`；`main` 已与 `origin/main` 同步（本机未装 `gh`，走 SSH remote + `git push -u`，无需 token）
 - [ ] 拍板 VM 类型与第一版指令集
 - [ ] 最小可跑闭环（lab 01 + 对应笔记）
-- [ ] 建 GitHub 远端（本机未装 `gh`，需先在网页或用 API 建空仓库，再 `git remote add` + push）
