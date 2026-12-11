@@ -1,0 +1,33 @@
+# build artifacts
+build/
+out/
+*.o
+*.a
+*.so
+*.dylib
+*.out
+*.bin
+*.elf
+*.map
+compile_commands.json
+
+# VM-specific generated stuff (adjust once the bytecode format is decided)
+*.bc
+*.vmb
+*.asm.bin
+
+# debug / core
+*.dSYM/
+core
+core.*
+*.log
+
+# editors / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# python (build/helper scripts)
+__pycache__/
+*.pyc
